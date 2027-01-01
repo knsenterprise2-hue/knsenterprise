@@ -67,7 +67,7 @@ composer.addPass(new OutputPass());
 let wide = 1;
 function resize() {
   camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
-  wide = Math.max(1, .78 / camera.aspect);      // step back on narrow screens so every letter fits
+  wide = Math.max(1, 1.02 / camera.aspect);      // step back on narrow screens so every letter fits
   renderer.setSize(innerWidth, innerHeight); composer.setPixelRatio(renderer.getPixelRatio()); composer.setSize(innerWidth, innerHeight);
 }
 addEventListener('resize', resize); resize();
